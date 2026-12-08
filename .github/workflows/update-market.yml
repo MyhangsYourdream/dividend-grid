@@ -50,5 +50,5 @@ jobs:
           path: .
       - name: Publish refreshed market data
         id: deployment
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v3
         if: steps.commit.outputs.changed == 'true'
